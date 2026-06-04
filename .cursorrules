@@ -1,0 +1,46 @@
+# ScoreMate — Cursor Rules
+
+## Project
+You are building ScoreMate, a fully offline mobile sports scorer app.
+Framework: Flutter (Dart). Target: Android + iOS.
+App name: ScoreMate. Package: com.scoremate.app
+
+## Core constraints — never break these
+- NO internet required for any core feature. All data is local only.
+- Database: Hive (fast key-value) + sqflite (relational match data).
+- State management: Riverpod (flutter_riverpod ^2.x). Never use setState in business logic.
+- Never use BuildContext across async gaps — use ref.read() instead.
+- All screens must work in both light and dark mode.
+- Minimum tap target size: 48x48dp (accessibility).
+- Font scale: score displays use 48sp+. All text minimum 14sp.
+- Use go_router for navigation. Never use Navigator.push directly.
+- Follow clean architecture: features/ → data/ domain/ presentation/
+- Every provider must be in its own file under providers/.
+- Write Dart null-safe code. No dynamic types.
+- Use const constructors wherever possible.
+- All colors defined in app_theme.dart / colors.dart — no hardcoded hex values elsewhere.
+
+## Folder structure (enforce strictly)
+lib/
+  core/
+    theme/
+    router/
+    database/
+    utils/
+    providers/
+  features/
+    dashboard/
+    match/
+    tournament/
+    history/
+    players/
+    settings/
+  shared/
+    widgets/
+    models/
+  main.dart
+
+## Do not generate
+- Any HTTP client code (dio, http) in Phase 1.
+- Firebase or cloud sync in Phase 1.
+- Any ads or analytics SDKs in Phase 1.

@@ -1,0 +1,11 @@
+{
+  "@@locale": "en",
+  "appTitle": "ScoreMate",
+  "startNewMatch": "Start New Match",
+  "continueMatch": "Continue Match",
+  "tournament": "Tournament",
+  "matchHistory": "Match History",
+  "settings": "Settings",
+  "comingSoon": "Coming soon",
+  "noMatchesYet": "No matches yet. Start your first match!"
+}
